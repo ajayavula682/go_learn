@@ -1,0 +1,38 @@
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binary, built with `go test -c`
+*.test
+
+# Output of the go coverage tool, compiled when running go test -cover
+*.out
+
+# Dependency directories (only needed if vendor/ is not checked in)
+# vendor/
+
+# Go workspaces
+go.work
+go.work.sum
+
+# IDE/Editor specific files
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# macOS specific files
+.DS_Store
+
+# Local compiled binaries
+cmd/tutorial_1/fun
+cmd/tutorial_1/main
+api
+fun
+main
